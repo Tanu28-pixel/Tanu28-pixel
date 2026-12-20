@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Computer Science Engineering Student
+- 🎓 Computer Science Engineering Graduate
 - 📊 Passionate about Data Analytics & Visualization
 - 📈 Building real-world analytics and dashboard projects
 - 🌱 Currently improving my skills in Data Analytics

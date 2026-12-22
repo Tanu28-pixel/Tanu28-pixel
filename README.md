@@ -51,15 +51,6 @@
 ### 📊 HR Analytics Project
 End-to-end HR Analytics project using Python, SQL, Excel, Power BI, and Tableau to analyze employee attrition, workforce trends, job satisfaction, overtime impact, and business insights through interactive dashboards and data storytelling.
 
-### 📈 Retail Sales Analysis
-Data analytics project focused on sales trends, customer behavior, KPI tracking, and business insights using Power BI and Excel.
-
-### 📊 Superstore Sales Dashboard
-Interactive Power BI dashboard analyzing sales, profit, and customer insights.
-
-### 🧬 Breast Cancer ML Classification
-Machine learning project using SVM and XGBoost for breast cancer prediction with SHAP explainability.
-
 ### AI Powered Customer Churn and Retention Intelligence
 An end-to-end customer churn analytics project that combines Python, SQL, and Power BI to identify churn patterns, understand customer behavior, analyze retention opportunities, and support data-driven business decisions.
 

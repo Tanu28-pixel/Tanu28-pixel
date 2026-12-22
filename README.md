@@ -10,7 +10,7 @@
 # Hi, I'm Tanvi Jadhav 👋
 
 ### 🌟 Aspiring Data Analyst  
-### Python • SQL • Power BI • Excel
+###  Tableau • Machine Learning (ML) • Statistics • Python • SQL • Power BI • Excel
 
 ---
 

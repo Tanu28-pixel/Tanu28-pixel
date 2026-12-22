@@ -38,6 +38,10 @@
 ![CSS](https://img.shields.io/badge/CSS-DBEAFE?style=for-the-badge&logo=css&logoColor=2563EB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=for-the-badge&logo=javascript&logoColor=7C3AED)
 
+![Tableau](https://img.shields.io/badge/Tableau-EDE9FE?style=for-the-badge&logo=tableau&logoColor=7C3AED)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-DBEAFE?style=for-the-badge&logo=scikitlearn&logoColor=2563EB)
+![Statistics](https://img.shields.io/badge/Statistics-FCE7F3?style=for-the-badge&logo=databricks&logoColor=DB2777)
+
 </p>
 
 ---
